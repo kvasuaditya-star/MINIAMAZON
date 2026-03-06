@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Profile - Amazon.in</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+
+<body>
+    <header>
+        <div class="nav-logo">amazon<span>.in</span></div>
+        <div class="nav-links">
+            <a href="/dashboard">Dashboard</a>
+            <a href="/logout" style="color: var(--amazon-orange);">Sign Out</a>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <div class="auth-container" style="max-width: 600px; margin-top: 20px; text-align: left;">
+            <h1 class="auth-title">Login & Security</h1>
+            <div style="border: 1px solid #ddd; border-radius: 8px; padding: 20px; margin-top: 20px;">
+                <div style="margin-bottom: 20px;">
+                    <strong>Name:</strong>
+                    <p>
+                        <%= user.name %>
+                    </p>
+                </div>
+                <div style="margin-bottom: 20px;">
+                    <strong>Email:</strong>
+                    <p>
+                        <%= user.email %>
+                    </p>
+                </div>
+                <p style="color: #555; font-size: 13px;">To edit your information, please contact support.</p>
+            </div>
+            <div style="margin-top: 20px;">
+                <a href="/dashboard" class="btn-primary"
+                    style="display: inline-block; text-decoration: none; text-align: center;">Done</a>
+            </div>
+        </div>
+    </main>
+</body>
+
+</html>

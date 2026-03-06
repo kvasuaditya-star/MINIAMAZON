@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amazon.in Dashboard</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+
+<body>
+    <header>
+        <div class="nav-logo">amazon<span>.in</span></div>
+        <div class="nav-links">
+            <a href="/profile">
+                <div>Hello, <%= user.name %>
+                </div>
+                <div class="nav-bold">Account & Lists</div>
+            </a>
+            <a href="/orders">
+                <div>Returns</div>
+                <div class="nav-bold">& Orders</div>
+            </a>
+            <a href="/cart" class="nav-bold">
+                Cart
+            </a>
+            <a href="/logout" style="color: var(--amazon-orange);">Sign Out</a>
+        </div>
+    </header>
+
+    <nav class="secondary-nav">
+        <a href="/dashboard">All</a>
+        <a href="/products">Products</a>
+        <a href="/profile">My Profile</a>
+        <a href="/orders">Orders</a>
+        <a href="/cart">Cart</a>
+        <a href="#">Today's Deals</a>
+        <a href="#">Customer Service</a>
+    </nav>
+
+    <main class="main-content">
+        <div class="dashboard-hero">
+            <h1>Welcome to your personalized Amazon Experience, <%= user.name %>!</h1>
+            <p>Shop the latest trends and items handpicked for you.</p>
+        </div>
+
+        <section>
+            <h2 style="margin-bottom: 20px;">Featured Products</h2>
+            <div class="product-grid">
+                <div class="product-card">
+                    <div class="product-image">Electronics</div>
+                    <div class="product-title">Latest Smartphones</div>
+                    <div class="product-price">₹14,999.00</div>
+                    <button class="btn-primary" style="font-size: 11px;">Add to Cart</button>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">Kitchen</div>
+                    <div class="product-title">Home Essentials</div>
+                    <div class="product-price">₹899.00</div>
+                    <button class="btn-primary" style="font-size: 11px;">Add to Cart</button>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">Fashion</div>
+                    <div class="product-title">Premium Watches</div>
+                    <div class="product-price">₹2,499.00</div>
+                    <button class="btn-primary" style="font-size: 11px;">Add to Cart</button>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">Books</div>
+                    <div class="product-title">Bestselling Novels</div>
+                    <div class="product-price">₹299.00</div>
+                    <button class="btn-primary" style="font-size: 11px;">Add to Cart</button>
+                </div>
+            </div>
+        </section>
+    </main>
+</body>
+
+</html>
